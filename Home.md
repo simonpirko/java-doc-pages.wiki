@@ -1,1 +1,1 @@
-Welcome to the java-doc-pages wiki!
+Welcome to the JResource!
