@@ -1,5 +1,5 @@
 # Welcome to the JResource!
-## Pure Java documentation.
+### Pure Java documentation.
 
 ### The ability to edit documentation for permanent communities.
 
