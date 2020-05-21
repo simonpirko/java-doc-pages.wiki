@@ -1,16 +1,16 @@
-1. Overview
+### 1. Overview
 * [Getting Started](https://github.com/simonpirko/java-doc-pages/edit/master/overview/getting-started.md)
 * [Download and Install]()
 * [Multiplatform]()
 * [Java for Server Side]()
 * [Java for Desktop]()
 * [Java for Android]()
-2. What's New
+### 2. What's New
 * [In Java 14]()
 * [In Java 13]()
 * [In Java 11]()
 * [In Java 9]()
-3. Basics
+### 3. Basics
 * [Syntax]()
 * [Operators]()
 * [Types]()
