@@ -11,6 +11,6 @@
 * [In Java 11](https://github.com/simonpirko/java-doc-pages/blob/master/getting-started.md)
 * [In Java 9](https://github.com/simonpirko/java-doc-pages/blob/master/getting-started.md)
 3. Basics
-* [In Java 14](https://github.com/simonpirko/java-doc-pages/blob/master/getting-started.md)
-* [In Java 14](https://github.com/simonpirko/java-doc-pages/blob/master/getting-started.md)
-* [In Java 14](https://github.com/simonpirko/java-doc-pages/blob/master/getting-started.md)
+* [Syntax](https://github.com/simonpirko/java-doc-pages/blob/master/getting-started.md)
+* [Operators](https://github.com/simonpirko/java-doc-pages/blob/master/getting-started.md)
+* [Types](https://github.com/simonpirko/java-doc-pages/blob/master/getting-started.md)
