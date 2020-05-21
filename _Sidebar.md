@@ -14,3 +14,8 @@
 * [Syntax](https://github.com/simonpirko/java-doc-pages/blob/master/getting-started.md)
 * [Operators](https://github.com/simonpirko/java-doc-pages/blob/master/getting-started.md)
 * [Types](https://github.com/simonpirko/java-doc-pages/blob/master/getting-started.md)
+* [Keywords](https://github.com/simonpirko/java-doc-pages/blob/master/getting-started.md)
+* [Decision Making](https://github.com/simonpirko/java-doc-pages/blob/master/getting-started.md)
+* [Loop Syntax](https://github.com/simonpirko/java-doc-pages/blob/master/getting-started.md)
+* [Methods](https://github.com/simonpirko/java-doc-pages/blob/master/getting-started.md)
+* [Arrays](https://github.com/simonpirko/java-doc-pages/blob/master/getting-started.md)
