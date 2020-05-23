@@ -1,5 +1,5 @@
 ### 1. Overview
-* [Getting Started](https://github.com/simonpirko/java-doc-pages/edit/master/overview/getting-started.md)
+* [Getting Started](https://github.com/simonpirko/java-doc-pages/blob/master/overview/getting-started.md)
 * [Download and Install]()
 * [Multiplatform]()
 * [Java for Server Side]()
