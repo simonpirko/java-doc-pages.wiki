@@ -11,10 +11,10 @@
 * [In Java 11]()
 * [In Java 9]()
 ### 3. Basics
-* [Syntax]()
-* [Operators]()
+* [Syntax](https://github.com/simonpirko/java-doc-pages/blob/master/basics/syntax.md)
+* [Operators](https://github.com/simonpirko/java-doc-pages/blob/master/basics/operators.md)
 * [Types]()
-* [Keywords]()
+* [Keywords](https://github.com/simonpirko/java-doc-pages/blob/master/overview/keywords.md)
 * [Decision Making]()
 * [Loop Control]()
 * [Methods]()
